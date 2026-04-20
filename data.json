@@ -1,0 +1,68 @@
+[
+    {
+        "id": 411272,
+        "name": "tost",
+        "surname": "jajowiec",
+        "date of birth": "21.06.1621",
+        "grades mathematics": [
+            5,
+            6
+        ],
+        "grades polish": [
+            4,
+            6
+        ],
+        "grades english": [
+            2
+        ]
+    },
+    {
+        "id": 70306,
+        "name": "kacper",
+        "surname": "vvvvv",
+        "date of birth": "10.12.2010",
+        "grades mathematics": [
+            1,
+            1
+        ],
+        "grades polish": [
+            1,
+            1,
+            1,
+            1
+        ],
+        "grades english": [
+            5,
+            5
+        ]
+    },
+    {
+        "id": 477668,
+        "name": "jasio",
+        "surname": "kapu",
+        "date of birth": "23.4.5655",
+        "grades mathematics": [
+            4,
+            4
+        ],
+        "grades polish": [
+            2,
+            3,
+            8,
+            5,
+            4
+        ],
+        "grades english": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    }
+]
